@@ -1,6 +1,6 @@
 # drawing-diff: Spotting What Really Changed Between Two Drawing Revisions
 
-<!-- add image: ![drawing-diff hero infographic](images/hero-infographic.png) -->
+![drawing-diff hero infographic](images/hero-infographic.png)
 <!-- Hero poster: CHALLENGE / SOLUTION / IMPACT layout. Left: engineer comparing two printed drawing sheets side by side. Centre: the tool reading two PDF revisions and producing a severity-ranked findings list. Right: a short, ordered review list with Critical/Major/Minor chips. -->
 
 Every engineer who has reviewed a drawing revision knows the ritual: two PDFs open side by side, eyes jumping back and forth, hoping to catch the one tolerance that moved from ±0.1 to ±0.05. The revision cloud is supposed to help, but clouds get forgotten, and the change that matters is rarely the one that was clouded.
@@ -75,7 +75,7 @@ flowchart LR
     M --> O4[CI exit code]
 ```
 
-<!-- add image: ![Architecture infographic](images/architecture-infographic.png) -->
+![Architecture infographic](images/architecture-infographic.png)
 <!-- Infographic: two PDF sheets feeding three parallel lanes (Text, Dimensions, Raster) that merge into a ranked findings list with outputs: console, JSON, annotated PDF, CI gate. -->
 
 ### Built to avoid false alarms
